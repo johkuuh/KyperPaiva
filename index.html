@@ -1,3 +1,4 @@
+
 <!-- Tämä sivu on vibe-koodattu ChatGPT:n avustuksella. -->
 <!DOCTYPE html>
 <html lang="fi">
@@ -9,18 +10,19 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="/views/Welcome/Welcome.css">
-    <link rel="stylesheet" href="/css/timer.css">
-    <title>KyberPäivä</title>
 
+    <link rel="stylesheet" href="./views/Welcome/Welcome.css">
+    <link rel="stylesheet" href="./css/timer.css">
+
+    <title>KyberPäivä</title>
 </head>
 
 <body>
     <div id="timer">10:00</div>
+
     <main>
         <div class="kehys">
-            <img src="../../assets/images/tietokone.png" class="tietokone" alt="Tietokone">
-
+            <img src="./assets/images/tietokone.png" class="tietokone" alt="Tietokone">
 
             <div class="näyttö">
                 <h1>Kyberpäivä</h1>
@@ -32,18 +34,16 @@
                         Jatka harjoitukseen painamalla "Tervetuloa töihin!" painiketta.
                     </p>
                 </div>
+
                 <div class="tervetuloa">
                     <button id="aloita-painike">Tervetuloa töihin!</button>
                 </div>
 
-
                 <div class="napsis">
-                    <img src="../../assets/images/napsis.png" alt="napsis-hahmo">
+                    <img src="./assets/images/napsis.png" alt="napsis-hahmo">
                 </div>
 
-
                 <div class="tehtäväpalkki">
-
                     <div class="ikoni" title="suosikit">
                         <span class="material-symbols-rounded">star</span>
                     </div>
@@ -55,16 +55,15 @@
                     <div class="ikoni" title="asetukset">
                         <span class="material-symbols-rounded">settings</span>
                     </div>
-
                 </div>
 
             </div>
-        </main>
-    <script src="../../js/gamestate.js"></script>
-    <script src="../../js/timer.js"></script>
-    <script src="Welcome.js"></script>
+        </div>
+    </main>
 
+    <script src="./js/gamestate.js"></script>
+    <script src="./js/timer.js"></script>
+    <script src="./views/Welcome/Welcome.js"></script>
 
 </body>
-
 </html>
