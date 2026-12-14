@@ -4,6 +4,5 @@ aloitaPainike.addEventListener("click", function () {
     resetGame();
     startTimer();
 
-
-    window.location.href = "../login/Login.html";
+    window.location.href = "./views/login/login.html";
 });
