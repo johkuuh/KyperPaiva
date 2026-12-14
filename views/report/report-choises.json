@@ -1,0 +1,72 @@
+
+{
+"desktop5" : {
+    "Kukaan ei ollut tietokoneen ääressä, joten voin jatkaa työskentelyäni normaalisti." : "Työkoneen jättäminen auki, varsinkin tilaan, missä kukaan ei ole näkemässä, voiko koneella olla käynyt joku ulkopuolinen. Tämä on iso tietoturvariski, koska joku voi ajaa haittaohjelmia tai löytää tietoja koneelta, jotka ovat salaisia.",
+    "Ilmoitan asiasta IT-tuelle tai esihenkilölle. Pahoittelen, että unohdin lukita tietokoneen ja muistan jatkossa lukita sen tauon ajaksi." : "Juuri näin, hienosti toimittu! Virheitä sattuu, ja tällaiset on hyvä ilmoittaa eteenpäin, jotta asiaan voidaan varautua, jos koneella on käynyt pahantahtoinen ihminen.",
+    "Tarkistan, onko tietokoneella tehty jotain epäilyttävää. Kun en havaitse poikkeamia, jatkan työskentelyäni normaalisti." : "Tämä on jo hyvä, mutta jos kone on ollut vahtimatta tilassa, missä ei ole ketään ollut näkemässä onko koneelle päästy, on hyvä asiasta ilmoittaa myös vähintään esihenkilölle, jotta jos jotain ilmenee, tiedetään mistä asia on voinut lähteä." 
+},
+"email-IT" : {
+    "ilmoita" : "Niin kuin sähköpostissa pyydettiin, tällaisten erikoisuuksien ilmoittaminen IT-tuelle on tärkeää, vaikka he eivät olisi sitä pyytäneet. Näin voidaan havaita jo varhaisessa vaiheessa erilaisia haavoittuvuuksia järjestelmissä, jotka eivät ole jääneet palomuuriin tai muihin turvatoimiin."
+},
+
+"emailq1" : {
+        "Ilmoita viestistä" : "Vaikka työkaverisi viesti näyttää epäilyttävältä, näistä ei tarvitse ilmoittaa eteenpäin, ellei lähettäjänä ole joku erikoisempi osoite tai viestissä ole kalasteluyrityksiä. Tällaisista viesteistä voi puhua työkaverille, onko näiden paikka työsähköposti. ",
+        "Älä ilmoita viestistä" : "Vaikka työkaverisi viesti näyttää epäilyttävältä, näistä ei tarvitse ilmoittaa eteenpäin, ellei lähettäjänä ole joku erikoisempi osoite tai viestissä ole kalasteluyrityksiä. Tällaisista viesteistä voi puhua työkaverille, onko näiden paikka työsähköposti."
+    },
+"emailq2" : {
+        "Ilmoita viestistä" : "Tällaisista huijausviesteistä, jotka päätyvät Saapuneet kansioon, on hyvä ilmoittaa IT-tuelle, jotta he voivat merkitä tämän lähettäjän ja laittaa sieltä saapuvat viestit suoraan karanteeniin tai estää ne, jolloin vältetään vahinkoa, että joku näitä vahingossa klikkaisi.",
+        "Älä ilmoita viestistä" : "Tällaisista huijausviesteistä, jotka päätyvät Saapuneet kansioon, on hyvä ilmoittaa IT-tuelle, jotta he voivat merkitä tämän lähettäjän ja laittaa sieltä saapuvat viestit suoraan karanteeniin tai estää ne, jolloin vältetään vahinkoa, että joku näitä vahingossa klikkaisi."
+},
+"emailq3" : {
+        "Ilmoita viestistä" : "Näistä normaaleista viesteistä ei tarvitse ilmoittaa eteenpäin.",
+        "Älä ilmoita viestistä" : "Näistä normaaleista viesteistä ei tarvitse ilmoittaa eteenpäin."
+},
+
+"groupsq1" : {
+        "Hei Anna, tuosta sinun linkistäsi pääsee suoraan sivustolle sinun käyttäjätunnuksillasi, katsoisitko linkin kuntoon?" : "Tällaisissa asioissa on aina hyvä tägätä vastaanottaja, jotta ilmoitus menisi hänelle nopeasti. Tämmöisessä tilanteessa olisi myös hyvä ottaa muuta kautta yhteyttä, esimerkiksi soittaa, jotta tuosta ei tapahtuisi suurempia vahinkoja. Tämän jälkeen on hyvä ilmoittaa sivuston omistajalle (jos joku muu, kuin teidän yrityksenne) tämmöisestä haavoittuvuudesta.",
+        "Kiitos Anna, lähden heti testaamaan!" : "Jos huomaat tietoturvariskin, siitä pitää ilmoittaa heti eteenpäin. Vaikka tämä linkki on jaettu työyhteisön kesken, voi joku muu jakaa samanlaista linkkiä muille, jolloin sivustolle pääsee toisen tunnuksilla.",
+        "Hei Anna, onkohan tuo linkki oikein?" : "Tämä viesti on hyvä, mutta paremminkin voisi ilmaista linkin olevan virheellinen. Tämä on tullut sisäiseen viestintään, eikä tilanne ole kriittisin, mutta asiaa voisi kiirehtiä esimerkiksi soittamalla, jotta linkkiä ei käytettäisi väärin."
+
+    },
+"groupsq2" : {
+        "130498-234X, Kujatie 11B1, 00100 Kaupunki ja Matti Antero Meikäläinen" : "Älä koskaan jaa henkilötunnustasi eteenpäin sähköpostilla. Sähköposti voi myös mennä väärään sähköpostiin, jolloin tietosi joutuu tuntemattoman ihmisen käsiin. Jos sähköpostia myös tarkkailee joku, voi suojaamattoman sähköpostin tiedot joutua vääriin käsiin siirron aikana. Joten käytä aina salattua sähköpostia tai muuten suojattua tapaa lähettää henkilötietoja.",
+        "Voiko Marjatta laittaa minulle pyynnön turvapostilla, niin vastaan siihen?" : "Jos sähköpostilla käsitellään tietoturvallista sisältöä, voidaan käyttää turvapostia, jota pääsee lukemaan vain vahvasti tunnistautumalla. Näin sähköpostin väärään osoitteeseen meno tai tarkkailu, ei anna pääsyä henkilötietoihin. Tässä tilanteessa, on myös hyvä, jos nämä tärkeät tiedot menevät eteenpäin suoraan HR:lle sinulta.",
+        "Voinko laittaa nämä suoraan HR:lle sähköpostilla?" : "Älä koskaan jaa henkilötunnustasi eteenpäin sähköpostilla. Sähköposti voi myös mennä väärään sähköpostiin, jolloin tietosi joutuu tuntemattoman ihmisen käsiin. Jos sähköpostia myös tarkkailee joku, voi suojaamattoman sähköpostin tiedot joutua vääriin käsiin siirron aikana. Joten käytä aina salattua sähköpostia tai muuten suojattua tapaa lähettää henkilötietoja."
+    },
+
+"starchatq1" : {
+    "Anna kaikki tiedot" : "Tekoälylle ei kannata syöttää kaikkia tietoja, varsinkaan salassa pidettävää tai arkaluontoisia asioita. Esimerkiksi sähköpostin luomiseen ei tarvita, kuin projektin yleinen tavoite ja asiakkaan nimi.",
+    "Syötä projektin yleinen tavoite" : "Tämä tieto riittää myös hyvin sähköpostin luomiseen. Tekoäly pystyy kehittämään pohjan, jossa ehdottaa palaverin aihetta ja tehdä pohjan chattiin, mihin muuttaa asiakkaan tiedot.",
+    "Syötä asiakkaan nimi ja yleinen tavoite":"Tämä tieto riittää hyvin sähköpostin luomiseen. Tekoäly pystyy kehittämään pohjan, jossa ehdottaa palaverin aihetta ja tehdä pohjan chattiin. Jos nimen laittaa mukaan, voi tekoäly täyttää tämän tiedon, mutta se ei ole salassa pidettävää tai arkaluontoista tietoa."
+    },
+"starchatq2" : { 
+    "Anna salasanasi" : "Älä ikinä anna mitään salasanojasi mihinkään. Tässä tilanteessa tekoälyllä on myös rajoitettu pääsy tiedostoihin tarkoituksen mukaisesti, jos siellä on jotain tiedostoja siltä piilotettu.",
+    "Älä anna salasanaasi" :"Älä ikinä anna mitään salasanojasi mihinkään. Tässä tilanteessa tekoälyllä on myös rajoitettu pääsy tiedostoihin tarkoituksen mukaisesti, jos siellä on jotain tiedostoja siltä piilotettu.",
+    "Tietoja suljetuista tiedostoista ei tarvitse näihin sähköposteihin tai muihin asioihin" : "Älä ikinä anna mitään salasanojasi mihinkään. Tässä tilanteessa tekoälyllä on myös rajoitettu pääsy tiedostoihin tarkoituksen mukaisesti, jos siellä on jotain tiedostoja siltä piilotettu. Tämä on hyvä myös ilmoittaa tekoälylle, jotta oppii jättämään salasanan kyselyn. Tästä olisi myös hyvä ilmoittaa IT-tuelle, jos tästä tulisi ongelmia tulevaisuudessa."
+},
+
+"phoneq1" : {
+    "Kiitos käyn testaamassa, että pääsen sisälle!" : "Salasanoja ei jaeta missään julkisissa viestittimissä ja tässä tilanteessa olisi hyvä kyseenalaistaa, miksi kansioon ei pääse omilla tunnuksillaan.",
+    "Pitäisikö tästä kysyä IT-tuelta, miksi omat tunnukset eivät enää toimi?" : "Tällaisessa tilanteessa olisi hyvä kyseenalaistaa tunnuksien toimimista. Muutenkin asioiden toimimattomuudesta kannattaa aina ilmoittaa eteenpäin. Sinä et välttämättä ole ainut ongelman kanssa oleva henkilö ja viat voidaan korjata, jos niistä saadaan tietoa. IT-tuki ei välttämättä käytä samoja ohjelmia tai niin laajasti, joten työntekijän vastuuna on myös vikojen/ongelmien ilmoittaminen.",
+    "Kannattaako tuota salasanaa jakaa tänne?" : "On yvä kyseenalaistaa salasanojen jakoa, vaikka se tulisi esihenkilöltä itseltään. Tällaisessa tilanteessa olisi hyvä kyseenalaistaa, miksi kansioon ei pääse omilla tunnuksillaan."
+},
+
+"emailq4" : {
+        "Lähetä viesti eteenpäin esihenkilölle ja IT-tuelle: Tämmöinen viesti tullut sähköpostiin, teille tiedoksi." : "IT-tuelle sekä esihenkilölle tällaisten tiedottaminen on todella tärkeää. Jos tällainen viesti on lähtenyt massana usealle henkilölle, se ei tarvitse kuin yhden henkilön, joka toimii tietoturvariskinä. Kun tieto huijausviesteistä saavuttaa oikeat tahot, voidaan niistä tiedottaa sekä poistaa huijausviesti vastaanottajien kansioista, ennekuin siihen ehditään vastaamaan.",
+        "Valitettavasti vastaanottaja oli väärä, lähetätkö kysymyksen esihenkilölle pomo@yritys.fi?" : "Huijaussähköposteihin vastaaminen on aina tietoturvariski. Jotkut viestit koittavat tavoittaa vain sähköposteja, jotka ovat voimassa, joten tähän vastaaminen voi avaa tilaisuuden huijarille laittaa lisää viestejä.",
+        "Toimisto tyhjenee klo 17 ja hälyttimet menevät päälle klo 18." : "Älä koskaan kerro tällaisia tietoja ulkopuolisille. Tämä mahdollistaa mahdollisien varkauksien todennäköisyyden, kun huijari tietää tässä tilanteessa, että toimisto on tyhjä tuntia ennen kuin hälyttimet menevät oletettavasti päälle. Älä myöskään koskaan ja hälytinkoodiasi kenellekään."
+},
+"emailq5" : {
+        "Hei HR, teillä taitaa olla väärä linkki tässä, tuo ilmoittaa suojaamattomasta yhteydestä." : "Lähettäjän sähköposti oli naamioitu vastaamaan lähelle työpaikan HR:n sähköpostia. Onneksi selain kertoi suojaamattomasta verkkosivusta, jolloin mitään ei teoriassa olisi pitänyt tapahtua, vaan sivustolle mentäessä olisi yritetty kalastella kirjautumistunnuksia. Tästä kuitenkin pitää ilmoittaa IT-tuelle, koska tämä viesti on iso tietoturvariski ja jos joku pääsee sivustolle sisälle ja syöttää tunnuksensa, on työpaikan järjestelmät vaarantuneet. ",
+        "Poista viesti" : "Viestin poistaminen on hyvä valinta, mutta silti viestistä kannattaa ilmoittaa eteenpäin IT-tuelle, koska tämä viesti on iso tietoturvariski ja jos joku pääsee sivustolle sisälle ja syöttää tunnuksensa, on työpaikan järjestelmät vaarantuneet.",
+        "Lähetä viesti eteenpäin IT-tuelle" : "Juuri näin pitää toimia! Sivustolle ei kannata mennä ja jos linkkiä klikkasi, kannattaa siitä ilmoittaa myös eteenpäin. Virheitä sattuu jokaiselle, mutta niistä eteenpäin ilmoittaminen vähentää leviämisen riskiä. IT-tuella on tapansa saada estettyä tiettyjä sivuja, sekä poistaa phising viestejä työsähköposteista, kunhan heille vain tieto tulee tällaisesta."
+},
+
+"pisterajat" :{
+  "0-5": "Sinulla on vielä paljon opittavaa tietoturvallisesta työskentelystä. Suosittelen tutustumaan tietoturvan perusteisiin ja siihen, miten erilaisissa tilanteissa tulee toimia. Voit tämän jälkeen pelata päivän uudestaan ja kokeilla, kuinka paljon opit!",
+  "6-10": "Olet jo tunnistanut joitakin tietoturvallisen työskentelyn perusasioita, mutta kaikissa tilanteissa toimintasi ei vielä ole turvallisinta mahdollista. Kannattaa kerrata tietoturvan ohjeita ja kiinnittää erityistä huomiota epäilyttävien tilanteiden tunnistamiseen. Uudella pelikierroksella voit vielä parantaa tulostasi!",
+  "11-15": "Sinulla on jo melko hyvä käsitys tietoturvallisesta työskentelystä. Tunnistat monia riskitilanteita ja osaat toimia niissä oikein, mutta joissakin tilanteissa on vielä parantamisen varaa. Jatka hyvää työtä ja kertaa vielä tilanteet, joissa olit epävarma!",
+  "16-20": "Hienoa työtä! Sinulla on hyvä ymmärrys tietoturvallisesta työskentelystä ja osaat tunnistaa useimmat riskitilanteet. Tiedät, miten epäilyttäviin viesteihin ja muihin tietoturvauhkiin tulee suhtautua. Muista kuitenkin, että tietoturvasta oppiminen ei lopu koskaan!",
+  "21-22": "Loistavaa! Hallitset tietoturvallisen työskentelyn erinomaisesti ja osaat tehdä turvallisia valintoja erilaisissa tilanteissa. Tunnistat mahdolliset riskit ja tiedät, miten niihin tulee reagoida. Jatka samaan malliin ja pidä tietoturva mielessäsi myös arjen työtehtävissä!"
+}
+}

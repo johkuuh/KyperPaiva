@@ -1,0 +1,99 @@
+/* Tämä tyylitiedosto on vibe-koodattu ChatGPT:n avustuksella. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #030011;
+    font-family: "Courier New", monospace;
+    position: relative;
+}
+
+.kahvitauko {
+    width: 100%;
+    min-height: 565px;
+    background: #030011;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: normal;
+    margin: 0 0 20px;
+}
+
+.kahvikuppi {
+    font-size: 100px;
+    margin-bottom: 50px;
+}
+
+.teksti {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    font-size: 18px;
+    flex-wrap: wrap;
+}
+
+.aika {
+    font-weight: bold;
+    min-width: 75px;
+}
+
+.loppu {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 10px 25px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+    color: #05000e;
+}
+
+@media (max-width: 600px) {
+    .kahvitauko {
+        min-height: 450px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .teksti {
+        gap: 12px;
+        font-size: 15px;
+    }
+}
+
+.aurinko {
+    position: fixed;
+    top: 25px;
+    left: 35px;
+    right: auto;
+    width: 75px;
+    height: 75px;
+    z-index: 10;
+}

@@ -1,0 +1,322 @@
+/* Tämä tyylitiedosto on vibe-koodattu ChatGPT:n avustuksella. */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #030011;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.kehys {
+    position: relative;
+
+    width: min(100%, 1500px);
+    aspect-ratio: 48 / 35;
+
+    margin: 16px auto 110px;
+}
+
+.tietokone {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    z-index: 1;
+}
+
+.näyttö {
+    position: absolute;
+
+    top: 8.9%;
+    left: 8.4%;
+
+    width: 84.2%;
+    height: 73.6%;
+
+    background-color: white;
+
+    border-radius: 5px;
+
+    z-index: 2;
+    overflow: hidden;
+
+    container-type: inline-size;
+}
+
+.analyysi {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border: 2px solid #e6d9f5;
+}
+
+.analyysi-otsikko {
+    width: 100%;
+
+    background-color: #ae73df;
+    color: white;
+
+    text-align: center;
+
+    padding: clamp(8px, 1.2cqw, 17px);
+
+    font-size: clamp(12px, 1.6cqw, 22px);
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+.analyysi-sisalto {
+    flex: 1;
+    min-height: 0;
+
+    padding: 2cqw 5%;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+.analyysi-sisalto h2 {
+    text-align: center;
+
+    font-size: clamp(11px, 1.3cqw, 18px);
+
+    margin: 0 0 1cqw;
+
+    color: #171321;
+}
+
+.yleinen-palaute {
+    width: 100%;
+
+    background-color: #f2eaf8;
+
+    padding: 2cqw 3%;
+
+    text-align: center;
+
+    font-family: monospace;
+
+    font-size: clamp(9px, 1cqw, 14px);
+
+    line-height: 1.6;
+
+    overflow-wrap: break-word;
+}
+
+.profiili-otsikko {
+    margin-top: 2cqw !important;
+    margin-bottom: 1cqw !important;
+}
+
+.profiili-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+
+    gap: 1cqw;
+
+    flex: 1;
+    min-height: 0;
+}
+
+.profiili-kortti {
+    position: relative;
+
+    min-width: 0;
+
+    background-color: #f2eaf8;
+
+    padding: 1.5cqw;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.8cqw;
+
+    overflow: hidden;
+}
+
+.kortti-otsikko {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 0.5cqw;
+
+    font-family: monospace;
+
+    font-size: clamp(8px, 0.95cqw, 14px);
+
+    color: #171321;
+}
+
+.profiili-kortti p {
+    font-family: monospace;
+
+    font-size: clamp(8px, 0.95cqw, 14px);
+
+    line-height: 1.4;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+.riski-kortti .material-symbols-rounded {
+    color: #ef3030;
+
+    font-size: clamp(12px, 1.6cqw, 22px);
+
+    flex-shrink: 0;
+}
+
+.painikkeet {
+    position: absolute;
+
+    top: calc(100% + 18px);
+
+    left: 8.4%;
+    width: 84.2%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(15px, 3.5vw, 55px);
+}
+
+.painikkeet button {
+    background-color: #b87dff;
+    color: black;
+
+    border: none;
+    border-radius: 30px;
+
+    padding:
+        clamp(8px, 1vw, 13px)
+        clamp(14px, 2vw, 30px);
+
+    font-size: clamp(10px, 1.2vw, 16px);
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.painikkeet button:hover {
+    background-color: #9254d1;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+
+    .kehys {
+        width: 96%;
+    }
+
+    .painikkeet {
+        gap: 2vw;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .kehys {
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 90px;
+    }
+
+    .analyysi-sisalto {
+        padding: 1.5cqw 3%;
+    }
+
+    .profiili-grid {
+        gap: 0.7cqw;
+    }
+
+    .profiili-kortti {
+        padding: 1cqw;
+    }
+
+    .painikkeet {
+        left: 3%;
+        width: 94%;
+
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .painikkeet button {
+        padding: 7px 10px;
+        font-size: 9px;
+    }
+
+}
+
+@media (min-width: 1000px) {
+
+    /* Pääotsikko */
+    .analyysi-otsikko {
+        font-size: clamp(20px, 1.9cqw, 27px);
+        padding: 1.5cqw;
+    }
+
+    /* Yleinen palaute -otsikko */
+    .analyysi-sisalto h2 {
+        font-size: clamp(16px, 1.5cqw, 21px);
+    }
+
+    /* Yleinen palauteteksti */
+    .yleinen-palaute {
+        font-size: clamp(13px, 1.2cqw, 17px);
+        line-height: 1.7;
+        padding: 2.2cqw 4%;
+    }
+
+    /* Taitoprofiilin korttien otsikot */
+    .kortti-otsikko {
+        font-size: clamp(12px, 1.15cqw, 17px);
+    }
+
+    /* Taitoprofiilin korttien tekstit */
+    .profiili-kortti p {
+        font-size: clamp(12px, 1.15cqw, 17px);
+        line-height: 1.5;
+    }
+
+    /* Varoituskuvake */
+    .riski-kortti .material-symbols-rounded {
+        font-size: clamp(17px, 1.8cqw, 25px);
+    }
+
+    /* Alapainikkeet */
+    .painikkeet button {
+        font-size: clamp(14px, 1.3vw, 18px);
+        padding: 12px 28px;
+    }
+}

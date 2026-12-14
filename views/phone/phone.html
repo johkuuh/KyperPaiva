@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="phone.css">
+    <link rel="stylesheet" href="../../css/styyle.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+    <title>Puhelin - Kyberpäivä</title>
+    <script src="../../components/saving-function.js" defer></script>
+    <script src="phone.js" defer></script>
+</head>
+<body>
+    <div id="timer">10:00</div>
+    <main>
+        <div class="puhelinreunat"> 
+
+            <div class="puhelin-naytto">
+                <div class="ylapalkki">
+                    <span>9:41</span>
+                    <div class="puhelinkuvakkeet" aria-label="Signal, Wi-Fi and battery">
+                        <span class="material-symbols-rounded centered" aria-hidden="true">circle</span>
+                        <span class="material-symbols-rounded" aria-hidden="true">wifi</span>
+                        <span class="material-symbols-rounded" aria-hidden="true">signal_cellular_4_bar</span>
+                        <span class="material-symbols-rounded" aria-hidden="true">battery_full</span>
+                    </div>
+                </div>
+
+                <div class="sovelluspalkki">
+                    <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                    <span class="material-symbols-rounded logo" aria-hidden="true">chat_bubble</span>
+                    <span class="sovelluspalkki-otsikko">WorkChat</span>
+
+                    <div class="sovelluspalkki-oikea">
+                        <span class="material-symbols-rounded rightside" aria-hidden="true">videocam</span>
+                        <span class="material-symbols-rounded rightside" aria-hidden="true">phone</span>
+                        <span class="material-symbols-rounded rightside" aria-hidden="true">more_vert</span>
+                    </div>
+
+                </div>
+                <div class="puhelin-viestit" aria-live="polite">
+                    <div class="vastaanotettu-viesti">
+                        <span class="lahettaja-nimi">~ Anna Korhonen</span>
+                        <p>Hei! Pääseekö joku katsomaan huomisen asiakaspalaverin materiaaleja? En pääse enää projektikansioon.</p>
+                    </div>
+                    <div class="vastaanotettu-viesti">
+                        <span class="lahettaja-nimi">~ Pomo</span>
+                        <p>En saanut korjattua kirjautumisongelmaa, joten tein yhteistunnuksen, jolla kaikki pääsevät kirjautumaan. <br><br>
+	                    Käyttäjätunnus: projektitiimi<br>
+	                    Salasana: Joulukuu26!</p>
+                    </div>
+                </div>
+                <div class="alapalkki">
+                    <span class="material-symbols-rounded" aria-hidden="true">sentiment_satisfied</span>
+                    <input type="text" aria-label="Kirjoita viesti" placeholder="Kirjoita viesti..." readonly>
+                    <button class="material-symbols-rounded send-btn" type="button" aria-label="Lähetä viesti" disabled>send</button>
+                </div>
+            </div>
+        </div>
+        <nav class="computer-actions" aria-label="Sivun toiminnot">
+            <a class="action-button secondary" href="/index.html">Takaisin etusivulle</a>
+            <a class="action-button" href="../desktop/desktop.html">Palaa työpöydälle</a>
+        </nav>
+    </main>
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+</body>
+</html>
+<!-- Sivusto on toteutettu tekoälyn avulla. Käytetty Visual Studio Coden sisäistä tekoälyä, GitHub Copilotia, sekä ChatGPT:tä. -->

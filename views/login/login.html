@@ -1,0 +1,86 @@
+
+<!-- Tämä sivu on vibe-koodattu ChatGPT:n avustuksella. -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Login.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+    <title>Kirjautuminen - KyberPäivä</title>
+</head>
+
+<body>
+    <div id="timer">10:00</div>
+    <main>
+        <div class="kehys">
+
+            <img src="../../assets/images/tietokone.png" class="tietokone" alt="Tietokone">
+
+            <div class="näyttö">
+
+                <div class="kirjautuminen">
+
+                    <h2>Kirjaudu sisään</h2>
+
+                    <form id="kirjautumis-lomake">
+
+                        <label for="kayttaja">Käyttäjätunnus</label>
+                        <input
+                            type="text"
+                            id="kayttaja"
+                            placeholder="Käyttäjätunnus"
+                            required
+                        >
+
+                        <label for="salasana">Salasana</label>
+                        <input
+                            type="password"
+                            id="salasana"
+                            placeholder="Salasana"
+                            required
+                        >
+
+                        <button type="submit">
+                            Kirjaudu
+                        </button>
+
+                    </form>
+                    
+                    
+                </div>
+                <div class="napsis">
+                    <img src="../../assets/images/napsis.png" alt="napsis-hahmo">
+                </div>
+
+                <div class="tehtäväpalkki">
+
+                    <div class="ikoni" title="suosikit">
+                        <span class="material-symbols-rounded">star</span>
+                    </div>
+
+                    <div class="ikoni" title="haku">
+                        <span class="material-symbols-rounded">search</span>
+                    </div>
+
+                    <div class="ikoni" title="asetukset">
+                        <span class="material-symbols-rounded">settings</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+      <script src="Login.js"></script>
+      
+
+</body>
+</html>

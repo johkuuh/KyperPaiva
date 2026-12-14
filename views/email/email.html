@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkMail</title>
+
+    <link rel="stylesheet" href="../../css/styyle.css">
+    <link rel="stylesheet" href="./email.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="kehys">
+        <img src="../../assets/images/tietokone.png" class="tietokone" alt="Tietokone">
+
+        <section class="näyttö">
+            <div class="sovellusalue">
+
+                <section class="workmail" data-visit="1">
+
+                    <header class="workmail-header">
+                        <h1>WorkMail</h1>
+
+                        <!-- Hakukenttä vain ulkoasua varten -->
+                        <div class="workmail-search">
+                            <span class="material-symbols-rounded" aria-hidden="true">search</span>
+                            <span class="workmail-search-label">Hae</span>
+                        </div>
+
+                        <span class="material-symbols-rounded workmail-profile" role="img"
+                            aria-label="Käyttäjäprofiili">
+                            account_circle
+                        </span>
+                    </header>
+
+                    <div class="workmail-layout">
+
+                        <nav class="workmail-sidebar" id="workmail-folder-menu" aria-label="Sähköpostikansiot">
+
+                            <!-- Vain ulkoasua varten -->
+                            <div class="workmail-compose">+ Uusi viesti</div>
+
+                            <ul class="workmail-folders">
+                                <li>
+                                    <button type="button" class="active" data-folder="inbox">
+                                        Saapuneet
+                                        <span class="workmail-unread-count" aria-label="Lukemattomia viestejä"></span>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button type="button" data-folder="sent">Lähetetyt</button>
+                                </li>
+                                <li>
+                                    <button type="button" data-folder="drafts">Luonnokset</button>
+                                </li>
+                                <li>
+                                    <button type="button" data-folder="trash">Roskakori</button>
+                                </li>
+                            </ul>
+                        </nav>
+
+                        <section class="workmail-inbox" aria-label="Sähköpostiviestit">
+                            <h2 class="workmail-inbox-title" id="workmail-folder-title">
+                                Saapuneet
+                            </h2>
+
+                            <div id="workmail-email-list"></div>
+                        </section>
+
+                        <article class="workmail-message" id="workmail-message-content" aria-live="polite">
+                            <button type="button" class="workmail-back">
+                                ← Saapuneet
+                            </button>
+
+                            <p class="workmail-placeholder">
+                                Valitse sähköposti lukeaksesi sen.
+                            </p>
+                        </article>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Yhteinen violetti tehtäväpalkki -->
+            <div class="tehtäväpalkki"></div>
+
+        </section>
+    </div>
+
+
+    <div class="computer-actions">
+        <button type="button" class="action-button secondary" onclick="window.location.href='../desktop/desktop2.html'">
+            Palaa työpöydälle
+        </button>
+
+        <button type="button" class="action-button" onclick="window.location.href='/index.html'">
+            Takaisin etusivulle
+        </button>
+
+
+    </div>
+
+    <script src="../../js/timer.js"></script>
+    <script>
+    initializeTimer();
+    </script>
+    <script src="../../components/saving-function.js" defer></script>
+    <script src="../../js/email.js"></script>
+    <script>
+        initWorkMail();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+<!-- Tämä sivu on vibe-koodattu ChatGPT:n avustuksella. -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahvitauko</title>
+
+    <!-- CSS-tiedosto -->
+    <link rel="stylesheet" href="break.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+</head>
+<div id="timer">10:00</div>
+
+<body>
+
+    <div class="kahvitauko">
+
+        <h1 id="otsikko">Kahvitauko...</h1>
+        
+
+        <div class="kahvikuppi">☕</div>
+
+        <div class="teksti" id="teksti">
+            <span>Takaisin töiden pariin</span>
+            <span class="aika" id="laskuri">30 sek</span>
+            <span>kuluttua</span>
+        </div>
+
+        <div class="loppu" id="loppu"></div>
+
+        <button id="uudelleen" onclick="napinToiminto()">
+            Aloita uudelleen
+        </button>
+
+            <div class="aurinko">
+                <svg viewBox="0 0 100 100" width="75" height="75">
+                    <g stroke="#F5D76E" stroke-width="2.5"
+                     stroke-linecap="round" fill="none">
+
+                    <circle cx="50" cy="50" r="19"/>
+
+                    <path d="
+                        M50 4 V17
+                        M50 83 V96
+                        M4 50 H17
+                        M83 50 H96
+                        M17.5 17.5 L27 27
+                        M73 73 L82.5 82.5
+                        M82.5 17.5 L73 27
+                        M27 73 L17.5 82.5
+                        M32 7 L37 19
+                        M68 81 L73 93
+                        M7 32 L19 37
+                        M81 63 L93 68
+                        M68 7 L63 19
+                        M37 81 L32 93
+                        M7 68 L19 63
+                        M81 37 L93 32
+                     "/>
+                    </g>
+                </svg>
+            </div>
+
+    </div>
+
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+    <script src="break.js"></script>
+
+</body>
+</html>

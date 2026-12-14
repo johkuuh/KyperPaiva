@@ -1,0 +1,414 @@
+/* Tämä tyylitiedosto on vibe-koodattu ChatGPT:n avustuksella. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: #030011;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.kehys {
+    position: relative;
+
+    width: min(100%, 1500px);
+    aspect-ratio: 48 / 35;
+
+    margin: 16px auto 110px;
+}
+
+.tietokone {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    z-index: 1;
+}
+
+
+
+.näyttö {
+    position: absolute;
+
+    top: 8.9%;
+    left: 8.4%;
+
+    width: 84.2%;
+    height: 73.6%;
+
+    background-color: white;
+
+    z-index: 2;
+
+    overflow: hidden;
+
+    padding: 1%;
+
+    container-type: inline-size;
+}
+
+
+.raportti {
+    position: relative;
+
+    width: 100%;
+    height: 91%;
+
+    border: 2px solid #e6d9f5;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+
+.raportti-otsikko {
+    background-color: #ae73df;
+    color: white;
+
+    text-align: center;
+
+    padding: clamp(8px, 1.2cqw, 18px);
+
+    font-size: clamp(12px, 1.5cqw, 22px);
+    font-weight: 300;
+
+    flex-shrink: 0;
+}
+
+
+.raportti-sisalto {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 2cqw 4%;
+
+    overflow-y: auto;
+}
+
+
+
+.raportti-sisalto h2 {
+    font-size: clamp(14px, 1.7cqw, 24px);
+    font-weight: normal;
+
+    margin: 0 0 0.5cqw;
+}
+
+
+
+.raportti-sisalto p {
+    font-size: clamp(10px, 1cqw, 15px);
+
+    margin: 0;
+}
+
+
+
+.tulosrivi {
+    display: flex;
+    justify-content: center;
+    gap: 2cqw;
+    width: 90%;
+    margin: 2cqw auto;
+}
+
+.tulos {
+    flex: 1;
+    min-width: 0;
+    padding: 1.5cqw;
+    border-radius: 0.5cqw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7cqw;
+    text-align: center;
+}
+
+.pisteet {
+    background-color: #e8ddf5;
+    color: #67418b;
+}
+
+.tulos strong {
+    font-size: clamp(16px, 2.3cqw, 28px);
+}
+
+.yhteenveto-otsikko {
+    text-align: left;
+
+    font-size: clamp(11px, 1.2cqw, 17px) !important;
+
+    margin: 1cqw 0 1cqw !important;
+}
+
+.pistepalaute {
+    width: 100%;
+    padding: 1cqw;
+    border-radius: 8px;
+    background-color: #f3edfa;
+    color: #4f356a;
+    font-size: clamp(10px, 1.1cqw, 15px) !important;
+    line-height: 1.4;
+}
+
+
+
+.näkymät {
+    display: flex;
+    justify-content: space-between;
+    gap: 1cqw;
+    width: 100%;
+}
+
+.näkymä {
+    flex: 1;
+    min-width: 0;
+    background-color: #eeeeee;
+    border-radius: 8px;
+    padding: 1.5cqw 0.5cqw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8cqw;
+}
+
+.näkymä-painike {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8cqw;
+    font: inherit;
+}
+
+.näkymä-painike:hover,
+.näkymä-painike:focus-visible {
+    color: #583b80;
+}
+
+.näkymä .material-symbols-rounded {
+    font-size: clamp(18px, 2.5cqw, 32px);
+    color: #583b80;
+}
+
+.näkymä small {
+    font-size: clamp(9px, 1.1cqw, 15px);
+    text-align: center;
+}
+
+.opit[hidden] {
+    display: none;
+}
+
+.opit article {
+    padding: 0.8cqw 0;
+    border-top: 1px solid #d5c9e2;
+    text-align: left;
+}
+
+.opit article p {
+    margin-top: 0.4cqw;
+    text-align: left;
+    font-size: clamp(10px, 1cqw, 14px);
+    line-height: 1.4;
+}
+
+.näkymä-sisältö[hidden] {
+    display: none;
+}
+
+
+.opit-otsikko {
+    text-align: left;
+
+    font-size: clamp(11px, 1.2cqw, 17px) !important;
+
+    margin: 2cqw 0 0.8cqw !important;
+}
+
+
+
+.opit {
+    background-color: #eeeeee;
+
+    border-radius: 10px;
+
+    padding: 1.5cqw;
+
+    text-align: left;
+
+    font-size: clamp(10px, 1.1cqw, 15px);
+
+    line-height: 1.5;
+
+    width: 100%;
+}
+
+
+.näkymät {
+    gap: 0.5cqw;
+}
+
+.näkymä {
+    padding: 1cqw 0.2cqw;
+}
+
+.painikkeet {
+    position: absolute;
+
+    top: calc(100% + 18px);
+    left: 8.4%;
+
+    width: 84.2%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(15px, 6vw, 100px);
+}
+
+.painikkeet button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #b87dff;
+    color: black;
+
+    border: none;
+    border-radius: 30px;
+
+    padding:
+        clamp(8px, 1vw, 13px)
+        clamp(14px, 2.5vw, 35px);
+
+    font-size: clamp(10px, 1.2vw, 16px);
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.painikkeet button:hover {
+    background-color: #9254d1;
+    transform: translateY(-2px);
+}
+
+
+
+@media (max-width: 900px) {
+
+    .kehys {
+        width: 96%;
+    }
+
+    .painikkeet {
+        gap: 2vw;
+    }
+
+}
+
+
+
+@media (max-width: 600px) {
+
+    .kehys {
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 90px;
+    }
+
+    .näyttö {
+        padding: 0.7%;
+    }
+
+    .raportti-sisalto {
+        padding: 1.5cqw 3%;
+    }
+
+    .painikkeet {
+        left: 5%;
+        width: 90%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .painikkeet button {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+}
+
+
+.tehtäväpalkki {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 9%;
+
+    background-color: #b87dff;
+
+    display: flex;
+    align-items: center;
+
+    gap: 1.5%;
+    padding-left: 2%;
+
+    z-index: 5;
+}
+
+
+
+.ikoni {
+    width: clamp(22px, 3cqw, 40px);
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+    background-color: #2c2c2c;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+}
+
+
+
+.ikoni .material-symbols-rounded {
+    font-size: clamp(15px, 2cqw, 27px);
+    line-height: 1;
+}

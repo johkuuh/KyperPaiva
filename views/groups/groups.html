@@ -1,0 +1,186 @@
+<!--
+ChatGPT:tä käytetty apuna ongelmatilanteiden selvittämisessä.
+Apua katsottu myös MDN Web Docsista.
+Lähde: https://developer.mozilla.org/
+-->
+
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groups - KyberPäivä</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&display=swap" rel="stylesheet">
+
+    <!-- Yhteinen kehys ja Groupsin omat tyylit -->
+    <link rel="stylesheet" href="../../css/styyle.css">
+    <link rel="stylesheet" href="./groups.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+</head>
+
+<body>
+    <div id="timer">10:00</div>
+    <main>
+        <div class="kehys">
+
+            <img src="../../assets/images/tietokone.png" class="tietokone" alt="Tietokone">
+
+            <section class="näyttö">
+
+                <div class="sovellusalue">
+
+
+                    <section class="groups">
+
+                        <!-- Groupsin yläpalkki -->
+                        <header class="groups-header">
+
+                            <!-- Mobiilivalikon painike -->
+                            <button type="button" class="groups-menu-toggle" aria-label="Avaa valikko"
+                                aria-expanded="false" aria-controls="groups-sidebar">
+                                <span class="material-symbols-rounded" aria-hidden="true">
+                                    menu
+                                </span>
+                            </button>
+
+                            <span class="material-symbols-rounded groups-logo" aria-hidden="true">groups</span>
+
+                            <h1>Groups</h1>
+
+
+                            <!-- Hakukenttä vain ulkoasua varten -->
+                            <div class="groups-search" aria-hidden="true">
+                                <span class="material-symbols-rounded">search</span>
+                                <span class="groups-search-placeholder">Hae</span>
+                            </div>
+
+
+                            <span class="material-symbols-rounded groups-profile" role="img"
+                                aria-label="Käyttäjäprofiili">
+                                account_circle
+                            </span>
+
+                        </header>
+
+                        <div class="groups-layout">
+
+                            <!-- Vasen palsta: sovelluksen valikko -->
+                            <nav class="groups-sidebar" id="groups-sidebar" aria-label="Groupsin valikko">
+
+                                <div class="groups-create" aria-hidden="true">
+                                    + Uusi ryhmä
+                                </div>
+
+                                <div class="groups-navigation">
+
+                                    <button type="button" class="groups-nav-button" data-section="chats">
+                                        Keskustelut
+                                        <span class="groups-notification" aria-label="1 uusi viesti">1</span>
+                                    </button>
+
+                                    <button type="button" class="groups-nav-button active" data-section="teams">
+                                        Ryhmät
+                                        <span class="groups-notification" aria-label="1 uusi viesti">1</span>
+                                    </button>
+
+
+                                    <!-- Vain ulkoasua varten -->
+                                    <span class="groups-nav-button groups-nav-static">
+                                        Kalenteri
+                                    </span>
+
+                                    <span class="groups-nav-button groups-nav-static">
+                                        Ilmoitukset
+                                    </span>
+
+
+                                </div>
+
+                            </nav>
+
+                            <!-- Keskipalsta: ryhmät tai keskustelut -->
+                            <section class="groups-list-panel" aria-label="Ryhmät ja keskustelut">
+
+                                <h2 id="groups-list-title">Ryhmät</h2>
+
+                                <div id="groups-list">
+                                    <!-- JavaScript lisää listan tähän -->
+                                </div>
+
+                            </section>
+
+                            <!-- Oikea palsta: aktiivinen keskustelu -->
+                            <section class="groups-conversation" aria-label="Valittu keskustelu">
+
+                                <header class="groups-conversation-header">
+
+                                    <button type="button" class="groups-back">
+                                        ← Takaisin
+                                    </button>
+
+                                    <h2 id="groups-conversation-title">
+                                        Oma tiimi
+                                    </h2>
+
+                                    <div class="groups-conversation-tabs">
+                                        <span class="active">Keskustelu</span>
+                                        <span>Jaettu</span>
+                                        <span>Kertaus</span>
+                                    </div>
+
+                                </header>
+
+                                <!-- Viestit ja vastausvaihtoehdot vierivät yhdessä -->
+                                <div class="groups-conversation-content">
+
+                                    <div class="groups-messages" id="groups-messages" aria-live="polite">
+                                        <!-- JavaScript lisää viestit tähän -->
+                                    </div>
+
+                                    <!-- Pelaajan vastaukset -->
+                                    <div class="groups-replies" id="groups-replies">
+                                        <!-- Vastausvaihtoehdot tänne -->
+                                    </div>
+
+                            </section>
+
+                        </div>
+
+                    </section>
+                    <!-- Yhteinen violetti tehtäväpalkki -->
+                    <div class="tehtäväpalkki"></div>
+
+            </section>
+        </div>
+
+
+        <!-- Navigointipainikkeet tietokoneen alapuolella -->
+        <nav class="computer-actions">
+            <button type="button" class="action-button secondary"
+                onclick="window.location.href='../desktop/desktop3.html'">
+                Palaa työpöydälle
+            </button>
+
+
+           <button type="button" class="action-button" onclick="window.location.href='/index.html'">
+            Takaisin etusivulle
+           </button>
+
+
+        </nav>
+    </main>
+
+
+    <!-- Väliaikainen testikäynnistys -->
+    
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+    <script src="../../components/saving-function.js" defer></script>
+    <script src="../../js/groups.js"></script>
+    <script>
+        initGroups();
+    </script>

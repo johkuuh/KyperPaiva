@@ -1,0 +1,767 @@
+
+/*
+ * CSS-tyylien toteutuksessa käytetty
+ * apuna W3Schoolia. ChatGPT:tä hyödynnetty asettelujen ja responsiivisuuden kehittämisessä.
+ */
+
+/* WorkMailin pääalue */
+.workmail {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #24202b;
+    background-color: #ffffff;
+    box-sizing: border-box;
+
+    /* alla oleva mahdollistaa mukautumisen WorkMailin omaan leveyteen */
+    container-type: inline-size;
+}
+
+/* Yhtenäinen kokolaskenta */
+.workmail,
+.workmail * {
+    box-sizing: border-box;
+}
+
+/* ========================================
+   YLÄPALKKI
+   ======================================== */
+
+.workmail-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 0 2.5%;
+    min-height: 11%;
+    background-color: #a875e2;
+    color: #ffffff;
+}
+
+.workmail-header h1 {
+    margin: 0;
+    font-size: clamp(14px, 2vw, 24px);
+    font-weight: 400;
+}
+
+/* Hakukenttä */
+.workmail-search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 170px;
+    max-width: 40%;
+    margin-left: 12px;
+    padding: 6px 10px;
+    background-color: #eee9ef;
+    color: #77717c;
+}
+
+/* Profiilikuvake */
+.workmail-profile {
+    margin-left: auto;
+    font-size: 36px;
+    line-height: 1;
+}
+
+/* ========================================
+   KOLMIPALSTAINEN SISÄLTÖ
+   ======================================== */
+
+.workmail-layout {
+    display: grid;
+    grid-template-columns: minmax(115px, 22%) minmax(180px, 24%) minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ========================================
+   VASEN PALSTA – KANSIOT
+   ======================================== */
+
+
+.workmail-sidebar {
+    min-width: 0;
+    padding: 12px 10px;
+    background-color: #dcd4e4;
+}
+
+
+.workmail-compose {
+    width: 100%;
+    padding: 10px 6px;
+    border: none;
+    background-color: #a875e2;
+    color: #ffffff;
+    font: inherit;
+    font-size: clamp(11px, 1.5vw, 18px);
+    cursor: pointer;
+}
+
+.workmail-compose:hover {
+    background-color: #9764d0;
+}
+
+.workmail-folders {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.workmail-folders button {
+    width: 100%;
+    padding: 10px 6px;
+    border: none;
+    background: transparent;
+    color: #24202b;
+    font: inherit;
+    font-size: clamp(11px, 1.4vw, 18px);
+    text-align: center;
+    cursor: pointer;
+}
+
+.workmail-folders button.active,
+.workmail-folders button:hover {
+    background-color: #eee9ef;
+}
+
+
+/* WorkMailin koristeelliset elementit */
+.workmail-compose {
+    text-align: center;
+    cursor: default;
+}
+
+.workmail-search {
+    cursor: default;
+}
+
+.workmail-search-label {
+    font-size: 14px;
+    color: #77717c;
+}
+
+/* Kansioiden ja ilmoituspallojen tasaus */
+.workmail-folders button[data-folder] {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.workmail-folders .workmail-unread-count {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.workmail-folders .workmail-unread-count[hidden] {
+    display: none;
+}
+
+
+/* ========================================
+   KESKIPALSTA – VIESTILISTA
+   ======================================== */
+
+.workmail-inbox {
+    min-width: 0;
+    min-height: 0;
+    padding: 12px;
+    overflow-y: auto;
+    background-color: #e9e4ec;
+}
+
+.workmail-inbox h2 {
+    margin: 0 0 16px;
+    font-size: clamp(13px, 1.7vw, 21px);
+    font-weight: 400;
+}
+
+#workmail-email-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Yksittäinen sähköpostikortti */
+.workmail-email-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid transparent;
+    background-color: #d4cfd8;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+}
+
+.workmail-email-item:hover {
+    background-color: #cbc3d2;
+}
+
+.workmail-email-item.active {
+    border-color: #28232e;
+}
+
+/* ========================================
+   LÄHETTÄJIEN VÄRILLISET KUVAKKEET
+   ======================================== */
+
+.workmail-avatar {
+    display: block;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+/* Keijo Kaveri */
+.workmail-avatar-keijo {
+    background-color: #447de1;
+}
+
+/* Huijausviesti */
+.workmail-avatar-roskaposti {
+    background-color: #dd6a38;
+}
+
+/* Esihenkilö */
+.workmail-avatar-pomo {
+    background-color: #8052b6;
+}
+
+
+/* IT-tuki – vihreä */
+.workmail-avatar-it-tuki {
+    background-color: #19aa66;
+}
+
+/* Huoltoyhtiö */
+.workmail-avatar-huoltomies {
+    background-color: #d66a38;
+}
+
+/* HR */
+.workmail-avatar-hr {
+    background-color: #8052b6;
+}
+
+
+/* Tekstit kuvakkeen oikealla puolella */
+.workmail-email-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    flex: 1;
+}
+
+.workmail-email-sender,
+.workmail-email-subject,
+.workmail-email-preview {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.workmail-email-sender {
+    font-size: clamp(11px, 1.3vw, 16px);
+    font-weight: 500;
+}
+
+.workmail-email-subject,
+.workmail-email-preview {
+    font-size: clamp(10px, 1.1vw, 13px);
+    overflow-wrap: anywhere;
+}
+
+.workmail-email-preview {
+    color: #514a58;
+}
+
+/* ========================================
+   OIKEA PALSTA – AVATTU SÄHKÖPOSTI
+   ======================================== */
+
+.workmail-message {
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    background-color: #ffffff;
+}
+
+/* Teksti silloin, kun viestiä ei ole valittu */
+.workmail-placeholder {
+    margin: 30px 20px;
+    color: #67616b;
+    font-size: 14px;
+}
+
+/* Viestin otsikkopalkki */
+.workmail-message-header {
+    padding: 16px 20px;
+    background-color: #dcd4e4;
+}
+
+.workmail-message-header h2 {
+    margin: 0 0 12px;
+    font-size: clamp(13px, 1.5vw, 20px);
+    font-weight: 400;
+}
+
+/* ========================================
+   AVATUN SÄHKÖPOSTIN LÄHETTÄJÄTIEDOT
+   ======================================== */
+
+.workmail-message-sender-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px 0;
+    width: 100%;
+}
+
+/* Lähettäjän nimi ja sähköpostiosoite */
+
+.workmail-sender-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    font-size: 14px;
+}
+
+.workmail-sender-info strong {
+    font-weight: 500;
+}
+
+.workmail-sender-info span {
+    color: #514a58;
+    overflow-wrap: anywhere;
+}
+
+/* Sähköpostin varsinainen sisältö */
+.workmail-message-body {
+    padding: 20px;
+    font-size: clamp(12px, 1.2vw, 16px);
+    line-height: 1.6;
+}
+
+.workmail-message-body p {
+    margin: 0 0 16px;
+}
+
+/* ILMOITA-painike */
+.workmail-report-button {
+    margin: 0 20px 20px;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 24px;
+    background-color: #a875e2;
+    color: #20142d;
+    font: inherit;
+    cursor: pointer;
+    box-shadow: 0 5px 10px #00000025;
+}
+
+.workmail-report-button:hover {
+    background-color: #9764d0;
+}
+
+/* ========================================
+   NÄPPÄIMISTÖN KÄYTTÖ
+   ======================================== */
+
+.workmail button:focus-visible {
+    outline: 3px solid #4d3185;
+    outline-offset: 2px;
+}
+
+/* ========================================
+   RESPONSIIVISUUS WORKMAILISSA
+   ======================================== */
+/* Kapeassa tilassa viestilista on ensisijainen näkymä */
+@container (max-width: 550px) {
+    .workmail-layout {
+        display: block;
+        overflow: hidden;
+    }
+
+    .workmail-inbox,
+    .workmail-message {
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+    }
+
+    .workmail-message {
+        display: none;
+    }
+
+    .workmail.is-reading .workmail-inbox {
+        display: none;
+    }
+
+    .workmail.is-reading .workmail-message {
+        display: block;
+    }
+}
+
+/* Takaisin-painike vain kapeissa näkymissä */
+.workmail-back {
+    display: none;
+}
+
+@container (max-width: 550px) {
+    .workmail-back {
+        display: block;
+        margin: 10px;
+        padding: 8px 12px;
+        border: none;
+        background: #eee9ef;
+        cursor: pointer;
+    }
+}
+
+/* Valikkopainike piilossa leveällä näytöllä */
+.workmail-menu-toggle {
+    display: none;
+}
+
+/* Kapean WorkMail-näkymän kansiovalikko */
+@container (max-width: 550px) {
+
+    .workmail-header {
+        gap: 8px;
+    }
+
+    .workmail-menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        padding: 4px;
+        border: none;
+        background: transparent;
+        color: white;
+        cursor: pointer;
+    }
+
+    .workmail-menu-toggle .material-symbols-rounded {
+        font-size: 24px;
+    }
+
+    .workmail-sidebar {
+        display: none;
+    }
+
+    .workmail.is-menu-open .workmail-sidebar {
+        display: block;
+        position: absolute;
+        z-index: 10;
+        top: 0;
+        left: 0;
+        width: min(240px, 85%);
+        height: auto;
+        padding: 12px;
+        box-shadow: 2px 5px 12px #00000030;
+    }
+
+    .workmail-layout {
+        position: relative;
+    }
+}
+
+/* Tyhjien sähköpostikansioiden ilmoitus */
+.workmail-empty-folder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 40px 12px;
+    text-align: center;
+    color: #625a6b;
+}
+
+.workmail-empty-folder .material-symbols-rounded {
+    font-size: 38px;
+    color: #a875e2;
+}
+
+.workmail-empty-folder p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   SÄHKÖPOSTIEN VALINTAPAINIKKEET
+   ======================================== */
+
+.workmail-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.workmail-choice-button {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #bca5d3;
+    border-radius: 8px;
+    background-color: #f2ecf8;
+    color: #24202b;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.workmail-choice-button:hover {
+    background-color: #e5d8f4;
+}
+
+.workmail-choice-button:focus-visible {
+    outline: 3px solid #4d3185;
+    outline-offset: 2px;
+}
+
+
+/* Lukemattomien sähköpostien ilmoituspallot */
+.workmail-unread-count,
+.workmail-email-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #9350c7;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.workmail-email-badge {
+    margin-left: auto;
+}
+
+
+/* Vastaa viestiin -painike */
+.workmail-answer-trigger {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #a875e2;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#workmail-message-content {
+    position: relative;
+}
+
+
+/* HR:n kyselylinkki */
+.workmail-survey-link {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #52205f;
+    font: inherit;
+    text-align: left;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+/* Epäilyttävän linkin varoitus */
+.workmail-warning {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.workmail-warning .material-symbols-rounded {
+    font-size: 48px;
+    color: #b43d52;
+}
+
+.workmail-warning-back {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #a875e2;
+    font: inherit;
+    cursor: pointer;
+}
+
+.workmail-sent-reply {
+    margin-top: 24px;
+    padding: 16px;
+    border-top: 1px solid #ddd;
+    background-color: #f8f6fb;
+    border-radius: 8px;
+}
+
+.workmail-sent-reply strong,
+.workmail-sent-reply span {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.workmail-sent-reply p {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   NAPSIS – WORKMAILIN ILMOITUS
+   ======================================== */
+
+
+.workmail {
+    position: relative;
+}
+
+.workmail-naps-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 100;
+
+    /* Sijoitetaan ilmoitus oikeaan alakulmaan */
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 2%;
+
+    /* Ei himmennetä WorkMailin taustaa */
+    background: transparent;
+
+    /* Muu WorkMail säilyy klikattavana */
+    pointer-events: none;
+}
+
+.workmail-naps-dialog {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: min(460px, 78%);
+    padding: 12px;
+
+    border: 1px solid #b87dff;
+    border-radius: 18px;
+    background-color: #fbf6ff;
+    box-shadow: 0 8px 24px rgb(23 19 33 / 25%);
+
+    /* Itse ilmoitusta voi klikata */
+    pointer-events: auto;
+}
+
+.workmail-naps-avatar {
+    flex: 0 0 auto;
+    width: clamp(48px, 6vw, 76px);
+    max-height: 14vh;
+    object-fit: contain;
+}
+
+.workmail-naps-message {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 0;
+
+    color: #35244b;
+    font-size: clamp(10px, 1.2vw, 15px);
+    line-height: 1.45;
+}
+
+.workmail-naps-name {
+    display: none;
+}
+
+.workmail-naps-bubble {
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    border-radius: 0;
+    background: transparent;
+
+    font: inherit;
+    line-height: inherit;
+}
+
+.workmail-naps-close {
+    min-height: 36px;
+    padding: 7px 20px;
+    margin: 0;
+
+    border: none;
+    border-radius: 20px;
+    background-color: #b87dff;
+    color: #21132f;
+
+    font: inherit;
+    font-size: clamp(10px, 1.1vw, 13px);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.workmail-naps-close:hover {
+    background-color: #d3b1ff;
+}
+
+.workmail-naps-close:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+@container (max-width: 400px) {
+    .workmail-naps-dialog {
+        width: 94%;
+        padding: 9px;
+        gap: 8px;
+    }
+
+    .workmail-naps-avatar {
+        width: 36px;
+        height: 36px;
+    }
+
+    .workmail-naps-message {
+        font-size: 11px;
+    }
+}

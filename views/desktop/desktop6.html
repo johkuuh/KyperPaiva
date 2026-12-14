@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styyle.css">
+    <link rel="stylesheet" href="desktop.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+    <!-- Napsis -->
+    <link rel="stylesheet" href="../../components/napsis/napsis.css">
+    <script src="../../components/napsis/napsis.js" defer></script>
+    <title>Työpöytä - Kyberpäivä</title>
+</head>
+<div id="timer">10:00</div>
+
+<body>
+    <main>
+        <div class="computer">
+            <img class="computer-frame" src="../../assets/images/tietokone.png" alt="Tietokone">
+
+            <section class="computer-screen" aria-label="Tietokoneen työpöytä">
+                                <!-- Popup -->
+                    <div id="welcome-popup" class="popup-overlay">
+                        <div class="popup-content">
+
+                            <button class="popup-close" aria-label="Sulje">
+                                &times;
+                            </button>
+
+                            <img
+                             src="../../assets/images/napsis.png"
+                             alt="Napsis"
+                             class="popup-image">
+
+                            <h2>Työpäivä on päättynyt!</h2>
+
+                            <p>Olet selviytynyt päivän haasteista. Kun kirjaudut ulos tietokoneelta, saat palautetta suorituksestasi.</p>
+
+                            <div class="popup-options">
+                                <a href="../../views/report/report.html" class ="popup-option">
+                                 Lopeta työpäivä ja kirjaudu ulos tietokoneelta.</a>
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                <!-- Desktop icons -->
+                 <nav class="desktop-icons" aria-label="Työpöydän kuvakkeet">
+
+                     <a class="desktop-icon" href="../email/email.html">
+                        <span class="icon-circle">
+                            <span class="material-symbols-rounded">mail</span>
+                        </span>
+                        <span class="icon-label">Sähköposti</span>
+                    </a>
+
+                    <a class="desktop-icon" href="../ai-chatbot/ai-chatbot.html">
+                        <span class="icon-circle">
+                            <span class="material-symbols-rounded">smart_toy</span>
+                        </span>
+                        <span class="icon-label">Starchat AI<br>- tekoälychat</span>
+                    </a>
+
+                    <a class="desktop-icon" href="../groups/groups.html">
+                        <span class="icon-circle">
+                            <span class="material-symbols-rounded">person</span>
+                        </span>
+                        <span class="icon-label">Groups</span>
+                    </a>
+
+                    <a class="desktop-icon">
+                        <span class="icon-circle">
+                            <span class="material-symbols-rounded">search</span>
+                        </span>
+                        <span class="icon-label">Internet</span>
+                     </a>
+
+                </nav>
+
+   
+                <!-- Taskbar -->
+    
+                <div class="taskbar" aria-label="Tehtäväpalkki">
+
+                    <a class="taskbar-button" aria-label="Suosikit">
+                        <span class="material-symbols-rounded">star</span>
+                    </a>
+
+                    <a class="taskbar-button" aria-label="Haku">
+                        <span class="material-symbols-rounded">search</span>
+                    </a>
+
+                    <a class="taskbar-button" aria-label="Asetukset">
+                        <span class="material-symbols-rounded">settings</span>
+                    </a>
+
+                </div>
+            </section>
+        </div>
+
+        <nav class="computer-actions" aria-label="Sivun toiminnot">
+            <a class="action-button secondary" href="/index.html">Takaisin etusivulle</a>
+            <a class="action-button" href="../phone/phone.html">Siirry puhelimeen</a>
+        </nav>
+    </main>
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+</body>
+</html>

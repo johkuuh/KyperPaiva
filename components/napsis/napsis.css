@@ -1,0 +1,127 @@
+/* NAPSIKSEN SIJOITTELU */
+
+#napsis-popup {
+    position: absolute;
+    right: 5%;
+    bottom: 10%;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-30px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.9s ease,
+        visibility 0.7s;
+}
+
+/* NAPSIS ILMESTYY */
+
+#napsis-popup.napsis-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* HAHMO */
+
+#napsis-hahmo {
+    width: clamp(100px, 9%, 120px);
+    cursor: pointer;
+}
+
+#napsis-hahmo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* PUHEKUPLA */
+
+#napsis-bubble {
+    position: relative;
+    width: clamp(170px, 25vw, 260px);
+    max-width: 90%;
+    padding: 16px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        visibility 0.4s;
+}
+
+#napsis-bubble.napsis-bubble-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* PUHEKUPLAN VÄKÄNEN */
+
+#napsis-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    right: 35px;
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 14px solid white;
+}
+
+/* SULJE-PAINIKE */
+
+#napsis-close {
+    position: absolute;
+    top: 0px;
+    right: 5px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #666;
+}
+
+/* SEURAAVA VINKKI */
+
+#napsis-next {
+    margin-top: 15px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #581568;
+    color: white;
+
+    cursor: pointer;
+}
+
+#napsis-next:hover {
+    background: #B87DFF;
+}
+
+/* MOBIILI */
+
+@media (max-width: 600px) {
+
+    #napsis-popup {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    #napsis-hahmo {
+        width: 100px;
+    }
+
+    #napsis-bubble {
+        width: min(260px, calc(100vw - 40px));
+    }
+}

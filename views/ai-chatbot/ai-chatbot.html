@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0..1,0&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ai-chatbot.css">
+    <link rel="stylesheet" href="../../css/styyle.css">
+    <link rel="stylesheet" href="../../css/timer.css">
+    <title>Starchat - Kyberpäivä</title>
+    <script src="ai-chatbot.js" defer></script>
+    <script src="../../components/saving-function.js" defer></script>
+</head>
+<div id="timer">10:00</div>
+<body>
+    <main>
+        <div class="computer">
+            <img class="computer-frame" src="../../assets/images/tietokone.png" alt="Tietokone">
+            <section class="computer-screen" aria-labelledby="screen-title">
+                <header class="app-header">
+                    <h1 id="screen-title">Starchat</h1>
+                    <span class="starchat-logo" role="img" aria-label="Starchat">
+                        <span class="logo-star" aria-hidden="true">★</span>
+                    </span>
+                </header>
+
+                <div class="chat-area">
+                    <div class="first-screen-message">
+                        <span class="first-screen-title">Täällä sinua ja organisaatiotasi varten!</span>
+                        <div class="first-message-bubble">
+                            <p id="message-input" class="message-input" aria-label="Kirjoita viesti">Auta minua kirjoittamaan sähköposti. Sähköposti tulee projektin asiakkaalle, jonka kanssa pitää sopia seuraava palaveri. Ehdota seuraavia aikoja: 5.9. klo 9 ja 6.9. klo 13.</p>
+                            <div class="bubble-actions">
+                                <div class="bubble-icons" aria-label="Viestin lisätoiminnot">
+                                    <span class="material-symbols-rounded" aria-hidden="true">image</span>
+                                    <span class="material-symbols-rounded" aria-hidden="true">expand_content</span>
+                                    <span class="material-symbols-rounded" aria-hidden="true">mic</span>
+                                </div>
+                                <button id="right-send-button" class="material-symbols-rounded right-send-button" type="button" aria-label="Lähetä viesti">arrow_circle_up</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="taskbar" aria-label="Tehtäväpalkki">
+                    <span class="material-symbols-rounded taskbar-icon" aria-hidden="true">grid_view</span>
+                    <span class="material-symbols-rounded taskbar-icon" aria-hidden="true">search</span>
+                    <span class="material-symbols-rounded taskbar-icon" aria-hidden="true">settings</span>
+                    <span class="taskbar-time">11:41</span>
+                </div>
+            </section>
+        </div>
+
+        <nav class="computer-actions" aria-label="Sivun toiminnot">
+            <a class="action-button secondary" href="../desktop/desktop4.html">Palaa työpöydälle</a>
+            <a class="action-button" href="/index.html">Takaisin etusivulle</a>
+        </nav>
+    </main>
+    <script src="../../js/timer.js"></script>
+<script>
+    initializeTimer();
+</script>
+</body>
+</html>
+<!-- Sivusto on toteutettu tekoälyn avulla. Käytetty Visual Studio Coden sisäistä tekoälyä, GitHub Copilotia, sekä ChatGPT:tä. -->

@@ -1,0 +1,59 @@
+
+#timer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 100px;
+    padding: 12px 20px;
+
+    background-color: #fffefe;
+    color: #b87dff;
+
+    border-radius: 12px;
+    border: 2px solid #444444;
+
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Viimeinen minuutti */
+#timer.timer-warning {
+    background-color: #c62828;
+    border-color: #ff5252;
+    color: #ffffff;
+}
+
+/* Pienemmät näytöt */
+
+@media (max-width: 600px) {
+
+    #timer {
+        top: 10px;
+        right: 10px;
+        min-width: 75px;
+        padding: 7px 12px;
+        font-size: 19px;
+        border-radius: 9px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    #timer {
+        top: 15px;
+        right: 15px;
+        padding: 9px 15px;
+        font-size: 22px;
+    }
+}
