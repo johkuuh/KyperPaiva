@@ -139,12 +139,6 @@ function naytaPistepalaute(pisteet, pisterajat) {
 
 alustaRaportti();
 
-// // Tarkempi analyysi
-// analyysiPainike.addEventListener("click", function () {
-
-//     window.location.href = "../score-analysis/analysis.html";
-// });
-
 // Pelaa uudelleen
 uudelleenPainike.addEventListener("click", function () {
 
@@ -154,7 +148,7 @@ uudelleenPainike.addEventListener("click", function () {
 
     if (vastaus) {
         resetGame();
-        window.location.href = "../login/login.html";
+        window.location.href = "../../index.html";
     }
 
 });

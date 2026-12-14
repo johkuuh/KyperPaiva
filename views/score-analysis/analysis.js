@@ -36,7 +36,7 @@ lopeta.addEventListener("click", function () {
     );
 
     if (vastaus) {
-        window.location.href = "../Welcome/Welcome.html";
+        window.location.href = "../../index.html";
     }
 
 });
