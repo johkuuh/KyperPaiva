@@ -22,7 +22,7 @@ uudelleen.addEventListener("click", function () {
 
     if (vastaus) {
         resetGame();
-        window.location.href = "../login/Login.html";
+        window.location.href = "../login/login.html";
     }
 
 });
